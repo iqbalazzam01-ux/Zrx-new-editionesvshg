@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZRX MOD MENU | ULTIMATE VIP INJECTOR</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/dist/css/all.min.css">
+    <style>
+        /* CSS FULL - THEME: DARK DRACULA RED */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Orbitron', sans-serif; }
+        body { background-color: #050505; color: #fff; overflow-x: hidden; }
+
+        /* LOGIN SCREEN */
+        #login-screen {
+            height: 100vh; display: flex; justify-content: center; align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://img.wallpaper.sc/android/images/1080x1920/android-1080x1920-wallpaper_01264.jpg');
+            background-size: cover; background-position: center;
+        }
+        .login-card {
+            background: rgba(15, 15, 15, 0.95); padding: 40px; border-radius: 20px;
+            border: 2px solid #ff0000; width: 350px; text-align: center;
+            box-shadow: 0 0 40px rgba(255, 0, 0, 0.4);
+        }
+        .login-card h1 { font-size: 2rem; margin-bottom: 20px; text-shadow: 0 0 10px #ff0000; }
+        .login-card input {
+            width: 100%; padding: 15px; margin: 10px 0; background: #222; border: 1px solid #444;
+            color: #fff; border-radius: 8px; outline: none; transition: 0.3s;
+        }
+        .login-card input:focus { border-color: #ff0000; box-shadow: 0 0 10px #ff0000; }
+
+        /* MAIN PANEL */
+        #main-panel { display: none; padding-bottom: 50px; }
+        header { 
+            text-align: center; padding: 40px; background: #0c0c0c; 
+            border-bottom: 3px solid #ff0000; box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+        .container { max-width: 1100px; margin: auto; padding: 20px; }
+        .status-header { display: flex; justify-content: space-between; margin-bottom: 30px; font-size: 0.8rem; color: #0f0; }
+
+        /* CARDS */
+        .grid-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card {
+            background: #111; padding: 25px; border-radius: 15px; border: 1px solid #333;
+            transition: 0.4s; position: relative; overflow: hidden;
+        }
+        .card:hover { border-color: #ff0000; transform: translateY(-10px); background: #161616; }
+        .card i { font-size: 40px; color: #ff0000; margin-bottom: 15px; }
+        .card h3 { margin-bottom: 10px; color: #ff0000; }
+        .card p { font-size: 0.85rem; color: #bbb; line-height: 1.4; }
+        .badge { position: absolute; top: 10px; right: 10px; background: #ff0000; padding: 2px 10px; font-size: 0.7rem; border-radius: 5px; }
+
+        /* SELECTOR & CONSOLE */
+        .inject-box { background: #111; margin-top: 40px; padding: 30px; border-radius: 20px; border: 1px solid #ff0000; text-align: center; }
+        select { width: 100%; max-width: 400px; padding: 15px; background: #222; color: #fff; border: 1px solid #444; border-radius: 10px; margin-bottom: 20px; }
+        #console {
+            background: #000; color: #0f0; padding: 20px; border-radius: 10px; text-align: left;
+            height: 200px; overflow-y: auto; font-family: 'Courier New', monospace; font-size: 0.85rem;
+            margin-bottom: 20px; border: 1px solid #111; display: none;
+        }
+
+        /* BUTTONS */
+        .btn-main {
+            padding: 15px 50px; background: #ff0000; color: #fff; border: none;
+            font-weight: bold; font-size: 1.1rem; border-radius: 50px; cursor: pointer;
+            transition: 0.3s; text-transform: uppercase;
+        }
+        .btn-main:hover { background: #cc0000; box-shadow: 0 0 30px #ff0000; transform: scale(1.05); }
+        .btn-main:disabled { background: #444; cursor: not-allowed; box-shadow: none; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="login-screen">
+        <div class="login-card">
+            <h1>ZRX <span style="color:red">VIP</span></h1>
+            <p style="color:#666; font-size: 0.7rem; margin-bottom: 20px;">MOD MENU v3.0 - OFFICIAL ACCESS</p>
+            <input type="text" id="u" placeholder="USERNAME">
+            <input type="password" id="p" placeholder="PASSWORD">
+            <button class="btn-main" style="width:100%" onclick="checkLogin()">AUTHORIZE</button>
+            <p id="err" style="color:red; display:none; margin-top:15px; font-size:0.8rem">INVALID ACCESS KEY!</p>
+        </div>
+    </div>
+
+    <div id="main-panel">
+        <header>
+            <h1 class="logo">ZRX <span>MOD MENU</span></h1>
+            <p style="letter-spacing: 5px; font-size: 0.7rem; color: #555;">PREMIUM HACKER INTERFACE</p>
+        </header>
+
+        <div class="container">
+            <div class="status-header">
+                <span>SYSTEM: ONLINE</span>
+                <span>SERVER: <span style="color:#ff0000">VIP PREMIUM</span></span>
+                <span>ANTI-BAN: ACTIVE</span>
+            </div>
+
+            <div class="grid-features">
+                <div class="card">
+                    <span class="badge">VIP</span>
+                    <i class="fas fa-crosshairs"></i>
+                    <h3>AIM NECK</h3>
+                    <p>Geser tombol tembak sedikit saja, bidikan otomatis tersedot dan mengunci di leher musuh.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">VIP</span>
+                    <i class="fas fa-microchip"></i>
+                    <h3>AIM BOT</h3>
+                    <p>Injeksi sistem aim paling halus. Tembakan lurus 100%, zero recoil, tanpa ada getaran layar.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">BRUTAL</span>
+                    <i class="fas fa-skull-crossbones"></i>
+                    <h3>HEADLOCK</h3>
+                    <p>Fitur tersadis. Nembak angin, kaki, atau badan pun otomatis narik ke kepala tanpa perlu drag shoot!</p>
+                </div>
+                <div class="card">
+                    <span class="badge">HARD</span>
+                    <i class="fas fa-lock"></i>
+                    <h3>AIMLOCK</h3>
+                    <p>Kunci kepala permanen. Gerakkan tombol tembak sebrutal mungkin, aim tetap lengket di kepala musuh.</p>
+                </div>
+            </div>
+
+            <div class="inject-box">
+                <h2 style="margin-bottom:20px">GAME INJECTOR</h2>
+                <select id="game">
+                    <option value="com.dts.freefireth">FREE FIRE ORIGINAL</option>
+                    <option value="com.dts.freefiremax">FREE FIRE MAX</option>
+                </select>
+                
+                <div id="console"></div>
+
+                <button id="inject-btn" class="btn-main" onclick="executeInject()">START INJECT FEATURES</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // FUNGSI LOGIN
+        function checkLogin() {
+            const user = document.getElementById('u').value;
+            const pass = document.getElementById('p').value;
+            if(user === "admin" && pass === "123") {
+                document.getElementById('login-screen').style.display = 'none';
+                document.getElementById('main-panel').style.display = 'block';
+            } else {
+                document.getElementById('err').style.display = 'block';
+            }
+        }
+
+        // FUNGSI INJECTOR BRUTAL
+        function executeInject() {
+            const game = document.getElementById('game').value;
+            const btn = document.getElementById('inject-btn');
+            const con = document.getElementById('console');
+            
+            btn.disabled = true;
+            btn.innerHTML = "INJECTING...";
+            con.style.display = "block";
+
+            const logData = [
+                "> INITIALIZING ZRX BYPASS SYSTEM...",
+                "> CONNECTING TO FIREBASE SERVER...",
+                "> GETTING OBB DATA FROM " + game + "...",
+                "> BYPASSING ANTI-CHEAT SHIELD v4.2...",
+                "> ENCRYPTING SCRIPT PACKAGES...",
+                "> [SUCCESS] INJECTING AIM NECK...",
+                "> [SUCCESS] INJECTING SMOOTH AIM BOT...",
+                "> [SUCCESS] INJECTING HEADLOCK BRUTAL...",
+                "> [SUCCESS] INJECTING PERMANENT AIMLOCK...",
+                "> CLEANING LOGS & ANTI-BAN ACTIVE...",
+                "> ALL FEATURES ARE 100% WORK!",
+                "> OPENING GAME..."
+            ];
+
+            let count = 0;
+            const process = setInterval(() => {
+                if(count < logData.length) {
+                    con.innerHTML += logData[count] + "<br>";
+                    con.scrollTop = con.scrollHeight;
+                    count++;
+                } else {
+                    clearInterval(process);
+                    // BUKA GAME OTOMATIS
+                    setTimeout(() => {
+                        window.location.href = "intent://#Intent;scheme=android-app;package=" + game + ";end";
+                        alert("INJEKSI BERHASIL!\n\nFitur Headlock & Aimlock Aktif.\nSilahkan masuk ke game sekarang.");
+                        btn.disabled = false;
+                        btn.innerHTML = "START INJECT FEATURES";
+                    }, 1000);
+                }
+            }, 700);
+        }
+    </script>
+</body>
+</html>
